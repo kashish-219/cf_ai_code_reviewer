@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Code Reviewer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white min-h-screen">
+  <div class="container mx-auto max-w-6xl p-4 py-8">
+    <!-- Header -->
+    <div class="text-center mb-8">
+      <h1 class="text-5xl font-bold mb-2 bg-gradient-to-r from-blue-400 via-purple-500 to-pink-500 bg-clip-text text-transparent">
+        AI Code Reviewer
+      </h1>
+      <p class="text-gray-400">Powered by Cloudflare Workers AI</p>
+    </div>
+    
+    <!-- Main Grid -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      
+      <!-- Code Editor Panel -->
+      <div class="bg-gray-800 rounded-xl shadow-2xl p-6">
+        <h2 class="text-2xl font-semibold mb-4 flex items-center">
+          <span class="mr-2">📝</span> Code Editor
+        </h2>
+        
+        <select id="language" class="w-full bg-gray-700 rounded-lg p-3 mb-4 text-white border border-gray-600 focus:border-blue-500 focus:outline-none">
+          <option value="javascript">JavaScript</option>
+          <option value="python">Python</option>
+          <option value="java">Java</option>
+          <option value="typescript">TypeScript</option>
+          <option value="cpp">C++</option>
+          <option value="go">Go</option>
+        </select>
+        
+        <textarea 
+          id="codeInput" 
+          class="w-full h-96 bg-gray-700 rounded-lg p-4 font-mono text-sm text-white border border-gray-600 focus:border-blue-500 focus:outline-none resize-none"
+          placeholder="// Paste your code here...
+function example() {
+  console.log('Hello, World!');
+}"></textarea>
+        
+        <div class="flex gap-3 mt-4">
+          <button id="reviewBtn" class="flex-1 bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 rounded-lg p-3 font-semibold transition-all transform hover:scale-105 shadow-lg">
+            🔍 Review Code
+          </button>
+          <button id="clearBtn" class="bg-gray-700 hover:bg-gray-600 rounded-lg px-6 font-semibold transition-all">
+            Clear
+          </button>
+        </div>
+      </div>
+      
+      <!-- Chat Panel -->
+      <div class="bg-gray-800 rounded-xl shadow-2xl p-6 flex flex-col">
+        <h2 class="text-2xl font-semibold mb-4 flex items-center">
+          <span class="mr-2">💬</span> AI Assistant
+        </h2>
+        
+        <div id="chatMessages" class="flex-1 overflow-y-auto space-y-3 mb-4 h-96 bg-gray-900 rounded-lg p-4 border border-gray-700">
+          <div class="bg-gradient-to-r from-blue-900 to-blue-800 rounded-lg p-4 shadow">
+            <p class="text-sm">👋 <strong>Hi!</strong> I'm your AI code reviewer. Paste your code and click <strong>"Review Code"</strong>, or ask me any coding questions!</p>
+          </div>
+        </div>
+        
+        <div class="flex gap-2">
+          <input 
+            id="chatInput" 
+            type="text" 
+            class="flex-1 bg-gray-700 rounded-lg p-3 text-white border border-gray-600 focus:border-green-500 focus:outline-none"
+            placeholder="Ask a question about your code..."
+            onkeypress="if(event.key==='Enter') document.getElementById('sendBtn').click()"
+          />
+          <button id="sendBtn" class="bg-gradient-to-r from-green-600 to-green-700 hover:from-green-700 hover:to-green-800 rounded-lg px-6 font-semibold transition-all transform hover:scale-105 shadow-lg">
+            Send
+          </button>
+        </div>
+      </div>
+      
+    </div>
+    
+    <!-- Status Bar -->
+    <div id="statusBar" class="mt-6 text-center text-gray-400 text-sm"></div>
+  </div>
+  
+  <script src="app.js"></script>
+</body>
+</html>
