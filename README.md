@@ -1,4 +1,3 @@
-cat > README.md << 'EOF'
 # CF AI Code Reviewer
 
 An intelligent AI-powered code review assistant built entirely on Cloudflare's platform, demonstrating the complete suite of Cloudflare AI and Workers technologies.
@@ -72,7 +71,7 @@ cf_ai_code_reviewer/
 ├── wrangler.toml          # Cloudflare configuration
 ├── package.json
 ├── tsconfig.json
-├── README.md              # This file
+├── README.md             
 └── PROMPTS.md            # AI prompts documentation
 ```
 
@@ -88,7 +87,7 @@ cf_ai_code_reviewer/
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/YOUR-USERNAME/cf_ai_code_reviewer.git
+git clone https://github.com/kashish-219/cf_ai_code_reviewer.git
 cd cf_ai_code_reviewer
 ```
 
@@ -195,10 +194,7 @@ MIT License - Feel free to use for learning and reference
 
 **Kashish Khatri**
 - MS Computer Science @ Northeastern University
-- GitHub: [@YOUR-USERNAME]
-- LinkedIn: [Your LinkedIn]
+- GitHub: https://github.com/kashish-219
+- LinkedIn: https://www.linkedin.com/in/kashish-khatri-b5a762271/
 
 ---
-
-**Built for Cloudflare's AI Application Assignment**
-EOF

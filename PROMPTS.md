@@ -1,4 +1,3 @@
-cat > PROMPTS.md << 'EOF'
 # AI Prompts Used in Development
 
 This document contains all AI prompts and interactions used during the development of the CF AI Code Reviewer project.
@@ -128,7 +127,6 @@ AI assistance was used for:
 - ✅ Deployment troubleshooting
 - ✅ Documentation writing
 
-All code was reviewed, understood, and customized by the developer.
 
 ---
 
@@ -141,9 +139,5 @@ Multiple prompts were used to debug:
 - Migration format requirements
 - Deployment prerequisites
 
-Each error was systematically resolved with AI guidance while understanding the underlying concepts.
 
 ---
-
-**Note:** This project demonstrates practical use of AI as a development assistant while maintaining full understanding and ownership of the codebase.
-EOF
